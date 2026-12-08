@@ -31,7 +31,7 @@ Sur le jeu de données **MicroLens-1M-x2** (`91 717` vidéos), construit à part
 
 ## 3. Pipeline de Bout en Bout (Graphical Abstract)
 
-![Graphical Abstract](graphical_abstract%20.png)
+![Graphical Abstract](Graphical_Abstract.png)
 
 ---
 
