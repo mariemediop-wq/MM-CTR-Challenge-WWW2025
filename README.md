@@ -18,7 +18,7 @@ Pour répondre aux contraintes industrielles de passage à l'échelle, la compé
 
 ---
 
-## 2. Notre Contribution Personnelle & Approche Technique
+## 2. Ma Contribution Personnelle & Approche Technique
 
 Sur le jeu de données **MicroLens-1M-x2** (`91 717` vidéos), construit à partir du framework [FuxiCTR](https://github.com), nous avons mené les étapes suivantes :
 
