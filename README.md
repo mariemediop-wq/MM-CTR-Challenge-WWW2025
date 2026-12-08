@@ -3,7 +3,6 @@
 Bonjour tout le monde ! Je m'appelle **Marième Diop**, étudiante en **Master 2 BDSI (Big Data et Systèmes Intelligents)**.  
 Dans le cadre de notre cours de **Web Analytics**, notre professeur nous a demandé de participer à la compétition internationale **MM-CTR Challenge (WWW 2025)** et d'y apporter notre propre contribution architecturale.
 
-* **Identifiant Codabench :** `mareme-diop` (Soumission officielle `#1078403`)
 * **Métrique d'évaluation :** `AUC_Task1&2` (évaluée sur 100 % du Test Set — `343 025` échantillons)
 
 ---
